@@ -51,7 +51,41 @@ function RootLayoutNav() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen
+          name="(tabs)"
+          options={{
+            headerShown: false,
+            title: 'Home',
+          }}
+        />
+        <Stack.Screen
+          name="api-list"
+          options={{
+            title: 'API List',
+            headerBackTitle: 'Home',
+          }}
+        />
+        <Stack.Screen
+          name="profile"
+          options={{
+            title: 'Profile',
+            headerBackTitle: 'Home',
+          }}
+        />
+        <Stack.Screen
+          name="details"
+          options={{
+            title: 'Details',
+            headerBackTitle: 'Back',
+          }}
+        />
+        <Stack.Screen
+          name="edit-profile"
+          options={{
+            title: 'Edit Profile',
+            headerBackTitle: 'Home',
+          }}
+        />
         <Stack.Screen name="modal" options={{ presentation: 'modal' }} />
       </Stack>
     </ThemeProvider>
